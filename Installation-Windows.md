@@ -1,5 +1,3 @@
-# WIKI page still to be updated to the current Proteo-Visualizer version
-
 # Installation - Windows
 
 ## Download the executable
@@ -20,23 +18,28 @@ Proteo-Visualizer can be installed directly from the downloaded executable file 
 
 A local disk for the installation is recommended. Earlier versions showed problems when the complete application folder itself was placed on a network drive.
 
+## Windows security prompts
+
+Because the application is distributed outside the Microsoft Store, Windows may display a security warning during its installation. Check that the file came from the official Proteo-Visualizer release repository before allowing it to run.
+
 ## Start Proteo-Visualizer
 
-Run the Proteo-Visualizer using the shortcut in the Start menu. Desktop shortcut is created automatically as well.
+Run the Proteo-Visualizer using the shortcut in the Start menu or Desktop shortcut created automatically.
 
 ## Workspace selection
 
-Upen the first application start, [Workspace](Workspaces) selection dialog is shown:
+Upon the first application start, [Workspace](Workspaces) selection dialog is shown:
 ![Application Workspace selection dialog (Windows OS version)](images/application-workspace-selection-dialog-windows-os-version.png)
 
-The Workspace can be the default location proposed by the application or another directory to which you have reliable read/write access. The same Workspace can be and will be by default used by later Proteo-Visualizer versions unless a release note says otherwise. Workspace folder can be changed in the appliation
+The Workspace can be the default location within your Windows AppData folder (accessible via %APPDATA% shortcut) proposed by the application or another directory to which you have reliable read/write access. The same Workspace can be and will be by default used by later Proteo-Visualizer versions. Folder on local SSD drive is preferred due to relatively high write/read speed requirements, especially when working with big projects. Workspace folder can be changed anytime later in the appliation, under the Projects tab, Charge workspace button:
+![Change workspace button](images/application-workspace-change-button.png)
 
-## Windows security prompts
+## Updating the application
 
-Because the application is distributed outside the Microsoft Store, Windows may display a security warning for a downloaded executable. Check that the file came from the official Proteo-Visualizer release repository before allowing it to run.
+Recent Proteo-Visualizer versions enable automatic application updates. The settings related to the update procedure is located under the application settings:
+![Application Update Settings](images/application-update-settings.png)
 
-<!-- TODO screenshot: Windows application folder in the current release -->
-<!-- TODO screenshot: current Workspace selection dialog on Windows -->
+New version is checked upon the application start and in case of new version presence, pop up window allowing you to download and install update is displayed. New version is checked periodically by the running Proteo-Visualizer application as well. Newer version check can be manually initiated from the Update settings menu.
 
 ## Next step
 
