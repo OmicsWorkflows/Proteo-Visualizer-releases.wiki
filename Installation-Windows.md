@@ -2,33 +2,34 @@
 
 # Installation - Windows
 
-> **Version note:** This page is adapted from the 2.10.x workshop manual. Verify executable names and Windows security behavior against the current release.
+## Download the executable
 
-## Download
+Download the Windows executable from the [current GitHub release](https://github.com/OmicsWorkflows/Proteo-Visualizer-releases/releases/latest).
 
-Download the Windows archive from the [current GitHub release](https://github.com/OmicsWorkflows/Proteo-Visualizer-releases/releases/latest).
-
-Historically, the Windows package used a name similar to:
+The Windows executable has the following naming pattern:
 
 ```text
-Proteo-Visualizer X.Y.Z-win32-x64-X.Y.Z.zip
+Proteo-Visualizer-Setup-X.Y.Z-Win-x64.exe
 ```
 
 where `X.Y.Z` is the application version.
 
-## Unpack the archive
+## Install the aplication
 
-Extract the archive to a local directory. Proteo-Visualizer can be run from the extracted application folder.
+Proteo-Visualizer can be installed directly from the downloaded executable file without any other application needed. Non admin user can install the aplication without the need of the system admin rights.
 
-A local disk is recommended. Earlier versions showed problems when the complete application folder itself was placed on a network drive.
+A local disk for the installation is recommended. Earlier versions showed problems when the complete application folder itself was placed on a network drive.
 
 ## Start Proteo-Visualizer
 
-Run the Proteo-Visualizer `.exe` file in the extracted directory. The executable name normally contains the application version.
+Run the Proteo-Visualizer using the shortcut in the Start menu. Desktop shortcut is created automatically as well.
 
-On first start, select a [Workspace](Workspaces).
+## Workspace selection
 
-The Workspace can be the default location or another directory to which you have reliable read/write access. The same Workspace can be reused by later Proteo-Visualizer versions unless a release note says otherwise.
+Upen the first application start, [Workspace](Workspaces) selection dialog is shown:
+![Application Workspace selection dialog (Windows OS version)](images/application-workspace-selection-dialog-windows-os-version.png)
+
+The Workspace can be the default location proposed by the application or another directory to which you have reliable read/write access. The same Workspace can be and will be by default used by later Proteo-Visualizer versions unless a release note says otherwise. Workspace folder can be changed in the appliation
 
 ## Windows security prompts
 

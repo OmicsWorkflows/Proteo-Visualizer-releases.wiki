@@ -6,9 +6,17 @@
 
 A configured graphical representation of data from a Project Table, such as a volcano, scatter, box, or violin plot.
 
+## Child Table View
+
+Table View defined relatively to its Parent Table View.
+
 ## Multiple Header
 
 A definition of the fixed prefix and suffix surrounding a Sample/Ratio Name in a family of repeated physical column names.
+
+## Parent Table View
+
+Table View defined from scratch.
 
 ## Project
 
