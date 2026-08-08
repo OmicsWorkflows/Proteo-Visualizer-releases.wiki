@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Maintainer Migration Notes
 
 This page is intended for maintainers while converting the 2025 workshop manual into current documentation. It is deliberately not linked from the main sidebar.

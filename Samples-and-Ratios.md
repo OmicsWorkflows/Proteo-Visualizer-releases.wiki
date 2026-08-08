@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Samples and Ratios in a Table View
 
 Proteomics data often contain repeated columns for samples, replicates, and statistical contrasts. Proteo-Visualizer uses **Sample/Ratio Names** to recognize these repeated columns and allows a Table View to control which of them are displayed.

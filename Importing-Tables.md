@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Importing Tables into a Project
 
 Tables are the underlying data sources of a Proteo-Visualizer Project.

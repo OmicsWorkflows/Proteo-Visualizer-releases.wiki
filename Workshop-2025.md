@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Workshop 2025 - Legacy Tutorial
 
 > **Archived tutorial**  

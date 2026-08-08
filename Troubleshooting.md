@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Troubleshooting
 
 Proteo-Visualizer is based on web/Electron technologies, so some failures resemble a browser page or renderer problem.

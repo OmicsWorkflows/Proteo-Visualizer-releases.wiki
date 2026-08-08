@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Installation - Windows
 
 > **Version note:** This page is adapted from the 2.10.x workshop manual. Verify executable names and Windows security behavior against the current release.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Tables and Linking
 
 A Proteo-Visualizer Project can contain several Tables. For proteomics reports, common examples are:

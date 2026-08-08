@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Sample and Ratio Names
 
 **Sample/Ratio Names** tell Proteo-Visualizer which variable parts of repeated column names correspond to biological samples, technical samples, replicates, or statistical contrasts.

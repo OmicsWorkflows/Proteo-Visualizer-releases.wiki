@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Creating Table Views for a Project
 
 After importing new data and correcting the Project's Sample/Ratio Names and Multiple Headers, inherited Table Views may still refer to old samples, ratios, or filters.

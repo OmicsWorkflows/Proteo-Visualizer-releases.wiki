@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Installation - macOS
 
 > **Version note:** This page is adapted from the 2.10.x workshop manual. Check the current release for architecture, signing, and startup details.

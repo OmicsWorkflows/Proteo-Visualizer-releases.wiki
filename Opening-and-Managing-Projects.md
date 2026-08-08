@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Opening and Managing Projects
 
 ## Open a Project

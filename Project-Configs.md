@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Project Configs
 
 A **Project config** is a reusable set of Project settings that can accelerate creation of another Project with a similar data structure.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Workspaces
 
 A **Workspace** is the directory Proteo-Visualizer uses to store Projects and application-generated files such as exported data.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Chart View
 
 Chart View provides interactive graphical views based on data stored in Project Tables.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Saving and Managing Table Views
 
 Table View changes are not automatically permanent.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Installation - Linux
 
 > **Version note:** Linux sandbox behavior is particularly version- and distribution-dependent. The commands below document the 2.10.x Electron package and should be retested for current releases.

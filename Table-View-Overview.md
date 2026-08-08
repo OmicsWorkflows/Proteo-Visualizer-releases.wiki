@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Table View Overview
 
 **Table Views are a central Proteo-Visualizer concept.** Understanding them makes most of the application much easier to use.

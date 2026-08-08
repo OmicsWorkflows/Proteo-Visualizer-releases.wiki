@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Exporting Data
 
 Use Table View's **Export** function when you need to continue working with Proteo-Visualizer data in Excel, R, Python, KNIME, or another analysis environment.

@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Filtering and Sorting
 
 Table Views can store row filters and sorting rules. This makes them useful for representing analytical questions rather than merely formatting columns.

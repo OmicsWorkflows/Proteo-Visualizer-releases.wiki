@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Columns and Visual Formats
 
 Table Views control both **which columns are shown** and **how those columns look**.

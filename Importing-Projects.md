@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Importing Projects
 
 Proteo-Visualizer Projects can be distributed as portable project archives with the extension:

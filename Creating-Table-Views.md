@@ -1,3 +1,5 @@
+# WIKI page still to be updated to the current Proteo-Visualizer version
+
 # Creating Table Views
 
 You can create a Table View from the current state of a Table.
