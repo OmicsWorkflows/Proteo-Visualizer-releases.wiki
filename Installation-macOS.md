@@ -1,36 +1,54 @@
-# WIKI page still to be updated to the current Proteo-Visualizer version
-
 # Installation - macOS
 
-> **Version note:** This page is adapted from the 2.10.x workshop manual. Check the current release for architecture, signing, and startup details.
+## Download the application
 
-## Download
+Download the macOS application from the [current GitHub release](https://github.com/OmicsWorkflows/Proteo-Visualizer-releases/releases/latest).
 
-Download the macOS archive from the [current GitHub release](https://github.com/OmicsWorkflows/Proteo-Visualizer-releases/releases/latest).
+Choose the build matching your Mac:
 
-The 2.10.x generation used archive names similar to:
+- `arm64` for Macs with Apple silicon
+- `x64` for Macs with an Intel processor
+
+Each build is available as either a `.dmg` disk image or a `.zip` archive containing the `.app` application bundle.
+
+The macOS installation files follow this naming pattern:
 
 ```text
-Proteo-Visualizer X.Y.Z-darwin-x64-X.Y.Z.zip
+Proteo-Visualizer-X.Y.Z-Mac-[arm64/x64].[dmg/zip]
 ```
 
-Current releases may use a different architecture or naming convention.
+where `X.Y.Z` is the application version.
 
-## Unpack and start
+## Install the application
 
-1. Extract the downloaded archive.
-2. Start the Proteo-Visualizer application from the extracted content.
-3. The first launch can take longer than later starts while the application is prepared for the local system.
-4. Select a [Workspace](Workspaces) when prompted.
+- **DMG:** Open the downloaded `.dmg` file and drag Proteo-Visualizer to the Applications folder.
+- **ZIP:** Extract the archive and move `Proteo-Visualizer.app` to the Applications folder.
 
-Earlier versions suggested a default Workspace under the user's application-support area, but any suitable writable local directory can be used.
+## macOS security prompt
 
-## macOS security
+Proteo-Visualizer is signed and notarized, but is distributed outside the App Store. On the first launch, macOS therefore warns that the application was downloaded from the internet. Check that it came from the official Proteo-Visualizer release repository, then confirm that you want to open it.
 
-macOS may restrict applications downloaded outside the App Store or applications that are not notarized in the way expected by the current macOS release. If macOS blocks startup, confirm that the archive was downloaded from the official release repository and follow the security guidance supplied with the current Proteo-Visualizer release.
+## Workspace selection
 
-<!-- TODO screenshot: current macOS application bundle -->
-<!-- TODO screenshot: current Workspace selection dialog on macOS -->
+On the first launch, the [Workspace](Workspaces) selection dialog is shown:
+![Application Workspace selection dialog (MacOS version)](images/application-workspace-selection-dialog-mac-os-version.png)
+
+The default location is:
+```text
+~/Library/Application Support/proteo-visualizer-workspace
+```
+
+This corresponds to `/Users/<username>/Library/Application Support/proteo-visualizer-workspace`. You can instead select another directory with reliable read/write access. A folder on a local SSD is recommended, especially for large projects. The same Workspace is used by later Proteo-Visualizer versions by default.
+
+The Workspace can be changed later under the Projects tab using the Change workspace button:
+![Change workspace button](images/application-workspace-change-button.png)
+
+## Updating the application
+
+Recent Proteo-Visualizer versions support automatic updates. Update options are available in the application settings:
+![Application Update Settings](images/application-update-settings.png)
+
+Proteo-Visualizer checks for a new version at startup and periodically while running. When an update is available, a dialog lets you download and install it. You can also check for updates manually in the Update settings.
 
 ## Next step
 
